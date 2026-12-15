@@ -32,7 +32,7 @@
   nixConfig = {
     extra-substituters = [ "https://futarimiti.cachix.org" ];
     extra-trusted-public-keys = [
-      "futarimiti.cachix.org-1:IGMsvnbRz4LniUy06SNfCVJfLxt6rV3c33//Fb75/2g=c"
+      "futarimiti.cachix.org-1:IGMsvnbRz4LniUy06SNfCVJfLxt6rV3c33//Fb75/2g="
     ];
   };
 }
