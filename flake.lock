@@ -60,15 +60,12 @@
       "locked": {
         "lastModified": 1778907716,
         "narHash": "sha256-ZuC9ROYauGY2lfaemeXY2YmGNj8xwFBiCIVgvs9SEZ0=",
-        "owner": "onion108",
-        "repo": "xibao-gen",
-        "rev": "a999b906927278f5b2168c2be5ecc3669c624644",
-        "type": "github"
+        "type": "tarball",
+        "url": "https://github.com/onion108/xibao-gen/archive/refs/heads/master.tar.gz"
       },
       "original": {
-        "owner": "onion108",
-        "repo": "xibao-gen",
-        "type": "github"
+        "type": "tarball",
+        "url": "https://github.com/onion108/xibao-gen/archive/refs/heads/master.tar.gz"
       }
     }
   },
