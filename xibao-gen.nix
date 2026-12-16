@@ -26,7 +26,7 @@
 rustPlatform.buildRustPackage.override { stdenv = clangStdenv; } (finalAttrs: {
   inherit pname version src;
 
-  cargoHash = "sha256-mbY5gTfTICwapIUVW9vFY738p6bs/9N9S89QlVkQuNA=";
+  cargoLock.lockFile = ./Cargo.lock;
 
   env = {
     SKIA_SOURCE_DIR =
