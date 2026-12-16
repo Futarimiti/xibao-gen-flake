@@ -25,7 +25,7 @@
 rustPlatform.buildRustPackage.override { stdenv = clangStdenv; } (finalAttrs: {
   inherit pname version src;
 
-  cargoHash = "sha256-0IgIXnJucNiYSrSdzVK4Fb0Bk+Fb+CsWEjs3VBBbtkU=";
+  cargoHash = "sha256-mbY5gTfTICwapIUVW9vFY738p6bs/9N9S89QlVkQuNA=";
 
   env = {
     SKIA_SOURCE_DIR =
@@ -33,9 +33,11 @@ rustPlatform.buildRustPackage.override { stdenv = clangStdenv; } (finalAttrs: {
         repo = fetchFromGitHub {
           owner = "rust-skia";
           repo = "skia";
-          tag = "m141-0.88.0";
-          hash = "sha256-CB7zRtAQ2KNak6YZB+5kAN/nkmou+mJM/pK/skN9Fqk=";
+          # see rust-skia:skia-bindings/Cargo.toml#package.metadata skia
+          tag = "m159.1";
+          hash = "sha256-zRyEYnkqtZkBhoGMuTy/rYpDbK3Ji6bIi2U/MbkBMQE=";
         };
+        # externals for skia are taken from skia/DEPS
         externals = linkFarm "skia-externals" (
           lib.mapAttrsToList (name: value: {
             inherit name;

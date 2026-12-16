@@ -1,29 +1,29 @@
 { "icu": { "url": "https://chromium.googlesource.com/chromium/deps/icu.git"
-         , "rev": "364118a1d9da24bb5b770ac3d762ac144d6da5a4"
-         , "sha256": "sha256-frsmwYMiFixEULsE91x5+p98DvkyC0s0fNupqjoRnvg="
+         , "rev": "d3c612f4414600bd06a68db89944df130b5bc248"
+         , "sha256": "sha256-l6XXVsOPRlCl9VCE0RyYe9A5gru89b0g+Pa4GNDTI5g="
          }
 , "zlib": { "url": "https://chromium.googlesource.com/chromium/src/third_party/zlib"
-          , "rev": "646b7f569718921d7d4b5b8e22572ff6c76f2596"
-          , "sha256": "sha256-jNj6SuTZ5/a7crtYhxW3Q/TlfRMNMfYIVxDlr7bYdzQ="
+          , "rev": "ec453dc9abac1ddf39ced752e72a7a80dcda1d91"
+          , "sha256": "sha256-fgpL7pibwxjIxa2gLfoKuNztLhCmBKtxybzoyh9zk1o="
           }
 , "libjpeg-turbo": { "url": "https://chromium.googlesource.com/chromium/deps/libjpeg_turbo.git"
-                   , "rev": "e14cbfaa85529d47f9f55b0f104a579c1061f9ad"
-                   , "sha256": "sha256-Ig+tmprZDvlf/M72/DTar2pbxat9ZElgSqdXdoM0lPs="
+                   , "rev": "640f254ad0fa03f6b1f29f89b7dd9366f2f6e533"
+                   , "sha256": "sha256-wor4RTF3/5BFL9EWcGEofY+M4HN2+/KJUaOY+u86K5Q="
                    }
 , "harfbuzz": { "url": "https://chromium.googlesource.com/external/github.com/harfbuzz/harfbuzz.git"
-              , "rev": "31695252eb6ed25096893aec7f848889dad874bc"
-              , "sha256": "sha256-Csyz08JTNXfY2fo27x1Eg1CqO/tt8Rt9udr3KflojSg="
+              , "rev": "316e8022228475d7cf35c2b08f6acd5ebf93da57"
+              , "sha256": "sha256-G72GzI2Yp/2XPUjLZJ8dT5XWQMvu9ItNX+CgtcHNxEQ="
               }
 , "wuffs": { "url": "https://skia.googlesource.com/external/github.com/google/wuffs-mirror-release-c.git"
-           , "rev": "e3f919ccfe3ef542cfc983a82146070258fb57f8"
-           , "sha256": "sha256-373d2F/STcgCHEq+PO+SCHrKVOo6uO1rqqwRN5eeBCw="
+           , "rev": "3bbda65fd6e7266f6cd80bc48f0c7ebce4e8f24b"
+           , "sha256": "sha256-fsvJf1VgSAyoGSJO+lohFM++q8hHz8l5WG3EoHDphu8="
            }
 , "expat": { "url": "https://chromium.googlesource.com/external/github.com/libexpat/libexpat.git"
-           , "rev": "8e49998f003d693213b538ef765814c7d21abada"
-           , "sha256": "sha256-zP2kiB4nyLi0/I8OsRhxKG0qRGPe2ALLQ+HHfqlBJ6Y="
+           , "rev": "bbdb35e85b68284cb20ad8876c56e9b80175babb"
+           , "sha256": "sha256-jhL7kLDPEZoZjJ8iw0/Gi63fDUhZTxyxh9OYsf9bKyc="
            }
 , "libpng": { "url": "https://skia.googlesource.com/third_party/libpng.git"
-            , "rev": "4e3f57d50f552841550a36eabbb3fbcecacb7750"
-            , "sha256": "sha256-tNRrA9RUp6Mi7dbIB/70a/4tn/JxAsTUb9EI9nlXLjM="
+            , "rev": "3061454d980de7d53608f594194cfac722721d2a"
+            , "sha256": "sha256-JSdzPsfRBjnk8DB/fkOCkaiUJ9/neQ2myIK5xnQuSsM="
             }
 }
