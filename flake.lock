@@ -52,7 +52,25 @@
       "inputs": {
         "flake-parts": "flake-parts",
         "nixpkgs": "nixpkgs",
+        "skia": "skia",
         "xibao-gen": "xibao-gen"
+      }
+    },
+    "skia": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797089060,
+        "narHash": "sha256-zRyEYnkqtZkBhoGMuTy/rYpDbK3Ji6bIi2U/MbkBMQE=",
+        "owner": "rust-skia",
+        "repo": "skia",
+        "rev": "be6e1e7c0e0aa59be3cc8fd280ea479ce2c3f000",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rust-skia",
+        "ref": "m159.1",
+        "repo": "skia",
+        "type": "github"
       }
     },
     "xibao-gen": {

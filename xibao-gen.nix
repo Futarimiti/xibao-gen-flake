@@ -3,7 +3,6 @@
   rustPlatform,
   stdenv,
   linkFarm,
-  fetchFromGitHub,
   fetchgit,
   runCommand,
   removeReferencesTo,
@@ -18,6 +17,8 @@
   gn,
   fontconfig,
 
+  skia',
+
   pname ? "xibao-gen",
   src,
   version ? "unstable-${src.lastModifiedDate}",
@@ -30,13 +31,6 @@ rustPlatform.buildRustPackage.override { stdenv = clangStdenv; } (finalAttrs: {
   env = {
     SKIA_SOURCE_DIR =
       let
-        repo = fetchFromGitHub {
-          owner = "rust-skia";
-          repo = "skia";
-          # see rust-skia:skia-bindings/Cargo.toml#package.metadata skia
-          tag = "m159.1";
-          hash = "sha256-zRyEYnkqtZkBhoGMuTy/rYpDbK3Ji6bIi2U/MbkBMQE=";
-        };
         # externals for skia are taken from skia/DEPS
         externals = linkFarm "skia-externals" (
           lib.mapAttrsToList (name: value: {
@@ -46,7 +40,7 @@ rustPlatform.buildRustPackage.override { stdenv = clangStdenv; } (finalAttrs: {
         );
       in
       runCommand "source" { } ''
-        cp -R ${repo} $out
+        cp -R ${skia'} $out
         chmod -R +w $out
         ln -s ${externals} $out/third_party/externals
       '';
