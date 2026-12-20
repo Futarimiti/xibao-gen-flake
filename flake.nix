@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs";
     flake-parts.url = "github:hercules-ci/flake-parts";
     xibao-gen = {
-      url = "tarball+https://github.com/onion108/xibao-gen/archive/refs/heads/master.tar.gz";
+      url = "github:onion108/xibao-gen";
       flake = false;
     };
     skia = {
